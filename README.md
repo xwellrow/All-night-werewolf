@@ -2,7 +2,7 @@
 
 A phone-based companion app for playing Werewolf in person. One person runs the game as **Game Master (GM)**. Everyone else joins on their own phone with a 4-letter room code, sees their secret role, and submits night actions privately. The app works out what happened each night and writes a script for the GM to read aloud at Town Hall.
 
-**Play it:** https://maxwellrowley93.github.io/All-night-werewolf/
+**Play it:** https://xwellrow.github.io/All-night-werewolf/
 
 ## How to play
 
